@@ -1,0 +1,6 @@
+id,date,type,category,amount,note
+f8da843d-22f3-4b58-9db5-0fe1d77352ff,2025-08-08,income,health,350.678,
+f613a368-a8b0-4338-a42f-691c76264293,2024-03-02,income,health,120.56,
+a48b5b35-1081-4f9a-bfb0-ac901ead549b,2025-04-03,income,health,340.0,
+9065e3b2-7244-4469-a79e-8f0b8f0b210b,2024-02-02,income,health,123.0,
+2acaf79a-538f-498a-b2cd-7cb9beb898fa,2025-07-05,expense,grocery,1234.234,for weekly food needs

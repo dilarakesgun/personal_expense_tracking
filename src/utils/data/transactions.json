@@ -1,0 +1,42 @@
+[
+  {
+    "id": "f8da843d-22f3-4b58-9db5-0fe1d77352ff",
+    "date": "2025-08-08",
+    "type": "income",
+    "category": "health",
+    "amount": 350.678,
+    "note": ""
+  },
+  {
+    "id": "f613a368-a8b0-4338-a42f-691c76264293",
+    "date": "2024-03-02",
+    "type": "income",
+    "category": "health",
+    "amount": 120.56,
+    "note": ""
+  },
+  {
+    "id": "a48b5b35-1081-4f9a-bfb0-ac901ead549b",
+    "date": "2025-04-03",
+    "type": "income",
+    "category": "health",
+    "amount": 340.0,
+    "note": ""
+  },
+  {
+    "id": "9065e3b2-7244-4469-a79e-8f0b8f0b210b",
+    "date": "2024-02-02",
+    "type": "income",
+    "category": "health",
+    "amount": 123.0,
+    "note": ""
+  },
+  {
+    "id": "2acaf79a-538f-498a-b2cd-7cb9beb898fa",
+    "date": "2025-07-05",
+    "type": "expense",
+    "category": "grocery",
+    "amount": 1234.234,
+    "note": "for weekly food needs"
+  }
+]
